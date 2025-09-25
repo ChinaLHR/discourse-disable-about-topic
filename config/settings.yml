@@ -1,0 +1,5 @@
+plugins:
+  disable_about_topic_enabled:
+    default: false
+    client: true
+    description: "Disable automatic creation of About topics when creating new categories"
